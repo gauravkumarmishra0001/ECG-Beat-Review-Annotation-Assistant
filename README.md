@@ -337,7 +337,7 @@ Make sure the following tools are installed:
 ### 1. Clone the Repository
 
 ```cmd
-git clone https://github.com/peeyoush/ECG-Beat-Review-Annotation-Assistant.git
+git clone https://github.com/gauravkumarmishra0001/ECG-Beat-Review-Annotation-Assistant.git
 ```
 
 Navigate into the project:
