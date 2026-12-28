@@ -536,7 +536,7 @@ Add the project's chosen license here and include the corresponding `LICENSE` fi
 
 ## Author
 
-**Peeyoush Shah**
+**Gaurav Kumar Mishra**
 
-- GitHub: [@peeyoush](https://github.com/peeyoush)
-- Project Repository: [ECG Beat Review & Annotation Assistant](https://github.com/peeyoush/ECG-Beat-Review-Annotation-Assistant)
+- GitHub: [@gauravkumarmishra0001](https://github.com/gauravkumarmishra0001)
+- Project Repository: [ECG Beat Review & Annotation Assistant](https://github.com/gauravkumarmishra0001/ECG-Beat-Review-Annotation-Assistant)
